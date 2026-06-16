@@ -5,8 +5,8 @@ import { sendGlobalLog, logEmbed } from '../lib/logger.js';
 
 // Add server IDs here that should be EXEMPT from global bans
 const EXEMPT_GUILD_IDS = [
-  // '123456789012345678',
-  // '987654321098765432',
+  // '1502655289386729653',
+  // '1493549808521318421',
 ];
 
 export const data = new SlashCommandBuilder()
